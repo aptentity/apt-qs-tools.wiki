@@ -3,7 +3,7 @@ Welcome to the apt-qs-tools wiki!
 致力于搜集个人的行为习惯数据，进而帮助人们更好地了解自我，发挥自我！
 
 1、手机使用情况
-- 亮屏、灭屏和解锁的时间、次数，亮屏的时长：使用app记录
+- 亮屏、灭屏和解锁的时间、次数，亮屏的时长：使用app记录，手机查看统计
 - app使用次数、时间与时长：使用app记录
 - 通话和短信的情况
 
@@ -18,6 +18,7 @@ Welcome to the apt-qs-tools wiki!
 - 体重：体重秤
 - 心率：heart rate，心率计
 - 血压
+- 心情
 
 5、时间使用情况
 - 记录每天花在各个事情上的时长：Gleeo Time Tracker
