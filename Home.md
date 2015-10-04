@@ -24,4 +24,4 @@ Welcome to the apt-qs-tools wiki!
 - 记录每天花在各个事情上的时长：Gleeo Time Tracker
 
 6、习惯管理
-7、
+7、饮食记录
