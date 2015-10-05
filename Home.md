@@ -15,6 +15,7 @@ Welcome to the apt-qs-tools wiki!
 - 睡眠时间、醒来时间，睡眠时长，深睡时长：小米手环记录，healthkit汇总
 
 4、身体指标
+5、电脑使用情况：RescueTime
 - 体重：体重秤
 - 心率：heart rate，心率计
 - 血压
